@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block title %} Signup {% endblock %}
+
+{% block content %} 
+<style>
+        button{
+          
+            justify-content: center;
+            color: white;
+            background-color: blue;
+            padding-left: 50px;
+            padding-right: 50px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .container{
+            width: 450px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 15px;
+        }
+        .cbutton{
+            text-align: center;
+            color: white;
+        }
+    </style>
+     <section class="container">
+        <h2>Create Account</h2><hr>
+   <div>
+    
+    <label for="">Full Name</label><br>
+    <input type="text" placeholder="Enter your full name">
+   </div>
+   
+
+   <div>
+    <label for="">Email Address</label><br>
+    <input type="" placeholder="Enter your Email">
+   </div>
+   
+   <div>
+    <label for="">Password</label><br>
+    <input type="" placeholder="Enter your password">
+   </div>
+   
+
+   <div>
+    <label for="">confirm password</label><br>
+    <input type="" placeholder="confirm your password">
+   </div>
+   
+
+   <div>
+    <label for="">I agree to terms and conditions</label><br>
+   <button class="cbutton">signup</button>
+   </form>
+   </div>
+   
+   <p>Already have an acoount? <a href="">login</a></p>
+   
+   </section>
+{% endblock %}
